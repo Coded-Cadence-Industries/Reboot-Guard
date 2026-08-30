@@ -1,0 +1,21 @@
+Product : RebootGuard
+Version : 260830-1605
+Built   : 260830-1605 Los Angeles time
+Machine : WT-X1
+
+Contents
+--------
+  CCI-mark.png                   650C687E2607E1CE
+  Install-RebootGuard.ps1        AB55397437826B63
+  MaintenanceReboot.ps1          D76BE31E4FF5DB96
+  Postpone Restart.cmd           57C238899FFFC60F
+  README.md                      5480187393ED8962
+  RebootGuard-Hold.ico           B7888579AEA650CC
+  RebootGuard.ico                23BB5CFF4AA211B6
+  RebootHold.Common.ps1          F9FA9209DBD29594
+  RebootHold.ps1                 A816E1823D30843B
+  RebootHoldTray.ps1             707DD0A60BB8DDF5
+  USER-GUIDE.html                EBC6175E69CF451D
+  USER-GUIDE.md                  C4832C0E98AFF116
+
+Copyright (c) 2026 Walter Taucher LLC   walter@taucher.llc
