@@ -1,4 +1,4 @@
-RebootGuard  -  version 260830-1605
+RebootGuard  -  version 260831-1006
 ==============================================================================
 
 WHAT THIS IS
@@ -47,6 +47,20 @@ DOCUMENTATION
 
   It is installed alongside the tool, and the Help button in the window
   opens it. Notes for whoever deploys the tool are installed with it.
+
+IF SOMETHING LOOKS WRONG
+
+  A user says they cannot see the tray icon:
+    Windows hides notification-area icons it has not seen before. Look
+    behind the "^" arrow next to the clock - it is almost always there.
+    Dragging it onto the taskbar makes it stay.
+
+  Anything else - run the health check, which changes nothing:
+
+    powershell -ExecutionPolicy Bypass -File "C:\ProgramData\RebootGuard\Test-RebootGuardInstall.ps1"
+
+    It reports the files, permissions, the scheduled task, what starts at
+    logon, the desktop shortcut, and whether the tray is actually running.
 
 SUPPORT
 
