@@ -1,5 +1,9 @@
 # RebootGuard
 
+**Free for personal, educational, business, and government use.**
+
+See [LICENSE.txt](LICENSE.txt) for details.
+
 ## Stop Windows from restarting while you're still working.
 
 RebootGuard prevents Windows update reboots from interrupting:
@@ -144,8 +148,8 @@ and you may modify it for use inside your own organisation.
 
 You may **not** sell it, rebrand it, or distribute it as your own work.
 
-RebootGuard is free, but it is not open source. See [LICENSE.txt](LICENSE.txt)
-for the full terms.
+RebootGuard is source-available software, not open-source software. See
+[LICENSE.txt](LICENSE.txt) for the full terms.
 
 ---
 

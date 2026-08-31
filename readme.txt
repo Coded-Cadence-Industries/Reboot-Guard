@@ -1,6 +1,10 @@
   REBOOTGUARD
   ==========================================================================
 
+  Free for personal, educational, business, and government use.
+
+  See LICENSE.txt for details.
+
   Stop Windows from restarting while you're still working.
   --------------------------------------------------------
 
@@ -159,8 +163,8 @@
 
   You may not sell it, rebrand it, or distribute it as your own work.
 
-  RebootGuard is free, but it is not open source. See LICENSE.txt: LICENSE.txt
-  for the full terms.
+  RebootGuard is source-available software, not open-source software. See
+  LICENSE.txt for the full terms.
 
   --------------------------------------------------------------------------
 
@@ -169,5 +173,5 @@
   Built for the rhythm of work.
 
   --------------------------------------------------------------------------
-  Version 260831-1145   (yymmdd-HHMM, Los Angeles time)
+  Version 260831-1200   (yymmdd-HHMM, Los Angeles time)
   Copyright (c) 2026 Walter Taucher LLC   walter@taucher.llc

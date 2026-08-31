@@ -2,9 +2,9 @@ RebootGuard Licence
 
 Copyright (c) 2026 Walter Taucher LLC. All rights reserved.
 
-RebootGuard is free to use. It is not open source. The permissions granted
-below are the only permissions granted, and all other rights remain with
-Walter Taucher LLC.
+RebootGuard is free to use. It is source-available software, not open-source
+software. The rights granted below are the only rights granted, and all other
+rights remain with Walter Taucher LLC.
 
 1. USE
 
