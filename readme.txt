@@ -1,71 +1,173 @@
-RebootGuard  -  version 260831-1047
-==============================================================================
+  REBOOTGUARD
+  ==========================================================================
 
-WHAT THIS IS
+  Stop Windows from restarting while you're still working.
+  --------------------------------------------------------
 
-  Your PC installs updates automatically and restarts to finish them,
-  usually overnight. That is fine - unless you left something running.
+  RebootGuard prevents Windows update reboots from interrupting:
 
-  RebootGuard lets whoever is at the keyboard postpone that restart for a
-  few hours or a few days, without needing admin rights. Holds expire on
-  their own, so updates can never be deferred indefinitely by accident.
+    - CAD renders
+    - Video exports
+    - Database imports
+    - Backups
+    - Simulations
+    - CNC jobs
+    - Long-running overnight tasks
 
-  Updates still install. Only the restart is postponed.
+  Windows updates still install normally.
 
-INSTALLING
+  Only the restart is postponed.
 
-  Double-click RebootGuard-Setup.cmd
+  --------------------------------------------------------------------------
 
-  It asks for administrator rights, unpacks itself, installs, and cleans
-  up. There is nothing to extract first and nothing else to download.
+  Download
+  --------
 
-  To see what is inside before running it:
+  Latest Release
 
-    RebootGuard-Setup.cmd /EXTRACT
+  Download RebootGuard-Setup.cmd from the Releases section.
 
-  That unpacks the files into a folder beside it and installs nothing.
-  It does not ask for administrator rights.
+  The installer is self-contained. No ZIP files, no prerequisites, and nothing
+  additional to install.
 
-OPTIONS
+  --------------------------------------------------------------------------
 
-  Anything the installer accepts can be passed straight through:
+  Why RebootGuard?
+  ----------------
 
-    RebootGuard-Setup.cmd -MaxHoldHours 120 -QuickHoldDays 1,3,5
-    RebootGuard-Setup.cmd -RebootTime 03:00 -SkipIfUserLoggedOn
-    RebootGuard-Setup.cmd -Uninstall
+  Most of the time, Windows maintenance reboots are harmless.
 
-REQUIREMENTS
+  Unfortunately, they can also interrupt important work that's still running
+  overnight.
 
-  Windows 10 or 11, or Windows Server 2016 or newer.
-  Windows PowerShell 5.1, which ships with Windows. Nothing to install.
-  Administrator rights, to register the scheduled task.
+  RebootGuard allows the person at the keyboard to postpone automatic
+  maintenance restarts for a few hours or a few days without requiring
+  administrator rights.
 
-DOCUMENTATION
+  Holds expire automatically, so updates can never be postponed indefinitely
+  by accident.
 
-  USER-GUIDE.html   for the people using the PC - how to postpone a
-                    restart, and what the warnings mean.
+  --------------------------------------------------------------------------
 
-  It is installed alongside the tool, and the Help button in the window
-  opens it. Notes for whoever deploys the tool are installed with it.
+  Screenshots
+  -----------
 
-IF SOMETHING LOOKS WRONG
+  Main Window
 
-  A user says they cannot see the tray icon:
-    Windows hides notification-area icons it has not seen before. Look
-    behind the "^" arrow next to the clock - it is almost always there.
-    Dragging it onto the taskbar makes it stay.
+  [see screenshot.png]
 
-  Anything else - run the health check, which changes nothing:
+  Tray Menu
 
-    powershell -ExecutionPolicy Bypass -File "C:\ProgramData\RebootGuard\Test-RebootGuardInstall.ps1"
+  [see tooltrayrightclick.png]
 
-    It reports the files, permissions, the scheduled task, what starts at
-    logon, the desktop shortcut, and whether the tray is actually running.
+  Desktop Shortcut
 
-SUPPORT
+  [see desktopicon.png]
 
-  walter@taucher.llc
+  --------------------------------------------------------------------------
 
-------------------------------------------------------------------------------
-Coded Cadence Industries  -  Built for the rhythm of work.
-Copyright (c) 2026 Walter Taucher LLC   walter@taucher.llc
+  Features
+  --------
+
+    - Simple tray icon interface
+
+    - One-click reboot postponement
+
+    - Hours or days
+
+    - Automatic expiration
+
+    - No administrator rights required
+
+    - Hold history and audit logging
+
+    - User-selectable durations
+
+    - Windows 10 and Windows 11
+
+    - Free for personal and business use
+
+  --------------------------------------------------------------------------
+
+  Installing
+  ----------
+
+  Double-click:
+
+      RebootGuard-Setup.cmd
+
+  The installer:
+
+    - Requests administrator rights
+    - Installs RebootGuard
+    - Creates shortcuts
+    - Cleans up after itself
+
+  Nothing else needs to be downloaded.
+
+  --------------------------------------------------------------------------
+
+  Inspect Before Installing
+  -------------------------
+
+  To view the contents before installation:
+
+      RebootGuard-Setup.cmd /EXTRACT
+
+  This extracts the files into a folder beside the installer and does not
+  install anything.
+
+  No administrator rights are required to extract and inspect the contents.
+
+  --------------------------------------------------------------------------
+
+  Requirements
+  ------------
+
+    - Windows 10
+    - Windows 11
+    - Windows Server 2016 or later
+    - Windows PowerShell 5.1 (included with Windows)
+
+  --------------------------------------------------------------------------
+
+  Support RebootGuard
+  -------------------
+
+  RebootGuard is free.
+
+  If it saved a render, backup, CAD job, video export, database import, or
+  other long-running task, please consider supporting the project.
+
+  Support RebootGuard
+
+  Donate via PayPal:
+  https://www.paypal.com/donate/?business=NFR422UQ3Q3HY&no_recurring=1&item_name=RebootGuard+is+free.+If+it+saved+a+render%2C+backup%2C+or+overnight+job%2C+please+support+future+development.&currency_code=USD
+
+  Every contribution helps keep RebootGuard available and improving.
+
+  --------------------------------------------------------------------------
+
+  License
+  -------
+
+  Copyright (c) 2026 Walter Taucher LLC. All rights reserved.
+
+  RebootGuard is free to use - personal, business, government, any number of
+  machines, no fee and no time limit. You may pass on the unmodified
+  installer, and you may modify it for use inside your own organisation.
+
+  You may not sell it, rebrand it, or distribute it as your own work.
+
+  RebootGuard is free, but it is not open source. See LICENSE.txt: LICENSE.txt
+  for the full terms.
+
+  --------------------------------------------------------------------------
+
+  Built by Coded Cadence Industries
+
+  Built for the rhythm of work.
+
+  --------------------------------------------------------------------------
+  Version 260831-1145   (yymmdd-HHMM, Los Angeles time)
+  Copyright (c) 2026 Walter Taucher LLC   walter@taucher.llc

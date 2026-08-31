@@ -1,0 +1,86 @@
+RebootGuard Licence
+
+Copyright (c) 2026 Walter Taucher LLC. All rights reserved.
+
+RebootGuard is free to use. It is not open source. The permissions granted
+below are the only permissions granted, and all other rights remain with
+Walter Taucher LLC.
+
+1. USE
+
+   You may install and use RebootGuard free of charge on any number of
+   computers for personal, educational, commercial, or governmental purposes.
+
+   No registration.
+   No per-seat fees.
+   No time limits.
+
+2. REDISTRIBUTION OF UNMODIFIED COPIES
+
+   You may copy and redistribute RebootGuard provided that:
+
+   a. the complete, unmodified installer is distributed;
+   b. this licence and all copyright, version, and product notices are
+      included;
+   c. you do not charge for the software itself; and
+   d. the software is distributed under its original name.
+
+3. INTERNAL MODIFICATION
+
+   You may modify RebootGuard for use within your own organisation.
+
+   Modified versions may not be distributed outside your organisation without
+   prior written permission from Walter Taucher LLC.
+
+4. RESTRICTIONS
+
+   Without prior written permission from Walter Taucher LLC, you may not:
+
+   a. sell, license, rent, lease, or sublicense RebootGuard;
+   b. redistribute modified versions of RebootGuard;
+   c. distribute RebootGuard under a different name;
+   d. remove, alter, or obscure copyright notices, product names,
+      trademarks, branding, or version information;
+   e. incorporate RebootGuard, in whole or in part, into another product
+      that you distribute.
+
+5. RESERVATION OF RIGHTS
+
+   All rights not expressly granted by this licence are reserved by
+   Walter Taucher LLC.
+
+   This licence does not transfer ownership of RebootGuard or any associated
+   trademarks, copyrights, branding, or intellectual property.
+
+6. NO WARRANTY
+
+   REBOOTGUARD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+   IN NO EVENT SHALL WALTER TAUCHER LLC BE LIABLE FOR ANY CLAIM, DAMAGES,
+   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+   OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH REBOOTGUARD OR
+   THE USE OF REBOOTGUARD.
+
+   Because RebootGuard influences restart behavior, it should be tested on a
+   small number of machines before wide deployment.
+
+7. SOURCE CODE
+
+   RebootGuard source code may be published for transparency, educational
+   purposes, and community review.
+
+   Publication of source code does not grant any rights beyond those granted
+   by this licence.
+
+8. COMMERCIAL LICENSING
+
+   Licences for redistribution, bundling, resale, rebranding, OEM use, or
+   inclusion within another product are available by separate agreement.
+
+Walter Taucher LLC
+walter@taucher.llc
+
+Coded Cadence Industries
+Built for the rhythm of work.
